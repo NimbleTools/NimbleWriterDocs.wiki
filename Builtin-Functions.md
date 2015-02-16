@@ -1,9 +1,9 @@
-## print
+# print
 Prints a line to console.
 #### Parameters:
 * `String strLine` The line to print.
 
-## Anchor
+# Anchor
 Returns an anchor for `Control.Anchor` properties.
 #### Parameters:
 * `bool left` Whether to set the `AnchorStyles.Left` flag.
@@ -13,12 +13,12 @@ Returns an anchor for `Control.Anchor` properties.
 #### Returns:
 An enum of type `AnchorStyles` ready for the `Control.Anchor` property.
 
-## InterfaceThemeControl
+# InterfaceThemeControl
 Themes the given control by user settings.
 #### Parameters:
 * `Control root` The control to modify. Can be a form, too.
 
-## DoFile
+# DoFile
 Execute a lua script file. Prefer to use this instead of lua's builtin `dofile`, as this is also able to load scripts from zip packages (useful for Steam Workshop).
 #### Parameters:
 * `String strFilename` The filename of the lua file to execute.
