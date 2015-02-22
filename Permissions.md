@@ -7,7 +7,7 @@ Allow access to Lua's built-in `io` library. (This excludes the `io.popen` funct
 Allow access to the [`net`](Lib-Net) library. This gives access to http requests, sockets, etc.
 
 * `DEBUG`  
-Allow access to Lua's built-in `debug` library. Generally, this permission is a red flag for users. Use this only if absolutely required.
+Allow access to Lua's built-in `debug` library. Generally, this permission is a red flag for users. Use this only if absolutely required, or for testing purposes.
 
 * `FULLTRUST`  
 **DO NOT USE THIS**. This allows access to everything, including the CLR. At the point of writing, this permission is used in the Console addon as to give it full debugging permissions to the entire application. Generally, this permission is a red flag for users. Use this only if a function you need is not covered by other permissions, and if we decided not to support it at all. If you need an API for something not covered, please contact us at <nimblewriter@angelog.nl>.
