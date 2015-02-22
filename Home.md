@@ -4,3 +4,4 @@ Check out the following topics:
 
 * [Built-in functions](Builtin-Functions)
 * [Available hooks](Hooks)
+* [Permissions](Permissions)
