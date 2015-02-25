@@ -85,6 +85,20 @@ Called when user switches to the "view" view.
 * `JsonNote note` The [usernote object](JsonNote) for which this view is intended.
 * `Panel panel` The panel in which the note's view controls are.
 
+# usernote.gettext
+Called on the fetching of the text of a usernote. In the callback, return the replacement text you'd like to show. If you return nil, it will remain the default value.
+
+#### Parameters:
+* `JsonNote note` The [usernote object](JsonNote) of the related note.
+* `string original` The original string that would show if the function returns nil.
+
+# usernote.getsubtext
+Called on the fetching of the subtext of a usernote. In the callback, return the replacement text you'd like to show. If you return nil, it will remain the default value.
+
+#### Parameters:
+* `JsonNote note` The [usernote object](JsonNote) of the related note.
+* `string original` The original string that would show if the function returns nil.
+
 # console.write
 Called when the program writes a string to console.
 
