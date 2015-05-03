@@ -4,7 +4,7 @@ Provides document Markdown formatting walkers.
 * `walkers:html(callback<string, HTMLWalker>, currentChapter = false)` Walks along the document, creating HTML tags from the Markdown formatting codes, then for each chapter, calls the callback function with the resulting HTML.
 
 # Permissions
-This library doesn't require any permissions.
+This library does not require any permissions.
 
 # Example
 ```Lua
