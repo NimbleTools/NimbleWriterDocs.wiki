@@ -42,11 +42,3 @@ Whatever the file returns.
 
 #### Example:
     DoFile("functions.lua")
-
-# user
-Gives information about a user
-
-#### Example:
-    user:steamid() 
----
-    user:steamname() 
