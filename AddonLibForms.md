@@ -1,13 +1,13 @@
 Provides functions to create user interfaces.
 
 # Functions
-* `forms:form(style = 'sizable')` Create a new form and return its [handle](AddonLibForms-FormHandle).
-* `forms:webform(url = 'about:blank', callback<string, string> callback = nil)` Create a new form with a web view on it and return its [handle](AddonLibForms-WebFormHandle). (This function requires the `NETWORK` permission.)
-* `forms:label()` Create a new label control and return its [handle](AddonLibForms-LabelHandle).
-* `forms:text()` Create a new textbox control and return its [handle](AddonLibForms-TextHandle).
-* `forms:button()` Create a new button control and return its [handle](AddonLibForms-ControlHandle).
-* `forms:combo()` Create a new combo control and return its [handle](AddonLibForms-ComboHandle).
-* `forms:check()` Create a new checkbox control and return its [handle](AddonLibForms-CheckHandle).
+* `forms:form(style = 'sizable')` Create a new form and return its [Form handle](AddonLibForms-FormHandle).
+* `forms:webform(url = 'about:blank', callback<string, string> callback = nil)` Create a new form with a web view on it and return its [WebForm handle](AddonLibForms-WebFormHandle). (This function requires the `NETWORK` permission.)
+* `forms:label()` Create a new label control and return its [Label handle](AddonLibForms-LabelHandle).
+* `forms:text()` Create a new textbox control and return its [Text handle](AddonLibForms-TextHandle).
+* `forms:button()` Create a new button control and return its [Control handle](AddonLibForms-ControlHandle).
+* `forms:combo()` Create a new combo control and return its [Combo handle](AddonLibForms-ComboHandle).
+* `forms:check()` Create a new checkbox control and return its [Check handle](AddonLibForms-CheckHandle).
 * `forms:theme(handle)` Apply the application theme to the given [Form handle](AddonLibForms-FormHandle).
 
 # Permissions
