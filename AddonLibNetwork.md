@@ -36,5 +36,15 @@ end)
 ```
 
 ```Lua
-
+-- just as an example, perform a simple http request
+local socket = net.sock:socket_tcp()
+net.sock:connect(socket, 'example.com', 80)
+net.sock:send(socket,
+  "GET / HTTP/1.1\n" ..
+  "Host: example.com\n" ..
+  "Connection: close\n" ..
+  "User-Agent: ExampleCode / JustUseNetHttpForHttpRequestsPlease\n\n"
+)
+print(net.sock:recv(socket, 50))
+net.sock:close()
 ```
