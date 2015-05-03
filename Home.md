@@ -1,4 +1,4 @@
-Welcome to the Nimble Writer documentation wiki!
+Welcome to the [Nimble Writer](http://store.steampowered.com/app/348200/) documentation wiki!
 
 Check out the following topics:
 
