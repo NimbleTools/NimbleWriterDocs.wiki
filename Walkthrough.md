@@ -1,1 +1,1 @@
-(This page is being worked on, please come back in a few hours!)
+(This page is being worked on, please come back later!)
