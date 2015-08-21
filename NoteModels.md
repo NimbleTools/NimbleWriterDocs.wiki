@@ -100,8 +100,7 @@ The note model for the character note is below:
 
 The following is a character with powers (Superhero) note: (I cant figure out how to publish to workshop so here it is. ~Jcc10)
 
-'''JSON
-
+```JSON
 {
   "name": "Character with Powers",
 
@@ -252,5 +251,4 @@ The following is a character with powers (Superhero) note: (I cant figure out ho
     }
   ]
 }
-
-'''
+```
