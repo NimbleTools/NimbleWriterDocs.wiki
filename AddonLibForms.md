@@ -1,7 +1,8 @@
 Provides functions to create user interfaces.
 
 # Functions
-* `forms:form(style = 'sizable')` Create a new form and return its [Form handle](AddonLibForms-FormHandle).
+* `forms:form(style = 'sizable')` Create a new sizable form and return its [Form handle](AddonLibForms-FormHandle).
+* `forms:form(style = 'fixedsingle')` Create a new fixed sized form and return its [Form handle](AddonLibForms-FormHandle).
 * `forms:webform(url = 'about:blank', callback<string, string> callback = nil)` Create a new form with a web view on it and return its [WebForm handle](AddonLibForms-WebFormHandle). (This function requires the `NETWORK` permission.)
 * `forms:label()` Create a new label control and return its [Label handle](AddonLibForms-LabelHandle).
 * `forms:text()` Create a new textbox control and return its [Text handle](AddonLibForms-TextHandle).
